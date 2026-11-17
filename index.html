@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<script>(function(){var d=document.documentElement;d.classList.add("pre","js");setTimeout(function(){d.classList.remove("pre")},400);setTimeout(function(){d.classList.add("h0")},2600);setTimeout(function(){d.classList.add("rvall")},7000)})()</script>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Amigo Chocolate 2026</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--pt:#000;--tx:#1d1d1f;--cz:#86868b;--bg:#f5f5f7;--ac:#6B3820;--ac2:#D9B48F;--ch:#2E1509;--ch2:#4A2412;--cr:#F2E4CF;--cr2:#C4A58A;--choco:#2e1509;--noite:#1B0E08;--creme:#F2E4CF;
+ --f:'Inter',-apple-system,BlinkMacSystemFont,'SF Pro Display','Helvetica Neue',Arial,sans-serif}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:var(--f);background:#fff;color:var(--tx);overflow-x:hidden;-webkit-font-smoothing:antialiased;letter-spacing:-.011em}
+a{color:inherit;text-decoration:none}
+.w{max-width:1240px;margin:0 auto;padding:0 5vw}
+#prog{position:fixed;top:0;left:0;height:3px;width:0;background:var(--cr);z-index:100}
+
+/* NAV */
+nav{position:fixed;top:0;left:0;right:0;z-index:60;height:64px;padding:0 5vw;display:flex;align-items:center;justify-content:space-between;color:var(--creme);transition:background .4s}
+nav.s{background:rgba(27,14,8,.88);backdrop-filter:saturate(180%) blur(20px)}
+nav .lg{font-weight:600;font-size:18px;letter-spacing:-.02em}
+nav ul{display:flex;gap:34px;list-style:none;font-size:14px;letter-spacing:-.005em}
+nav ul a{opacity:.85;transition:opacity .2s}nav ul a:hover{opacity:1}
+
+/* HERO */
+#hero{position:relative;background:var(--bg);text-align:center;padding:210px 0 0;overflow:hidden}
+.calda-sombra{position:absolute;top:0;left:0;right:0;height:380px;z-index:5;pointer-events:none;filter:drop-shadow(0 14px 14px rgba(27,14,8,.28))}
+.calda{position:absolute;inset:0;filter:url(#goo)}
+.calda .topo{position:absolute;left:-2%;right:-2%;top:-10px;height:74px;background:linear-gradient(#2E1509,#1B0E08)}
+.calda .d{position:absolute;top:40px;height:calc(var(--m)*.75);background:linear-gradient(#2E1509,#4A2412);border-radius:0 0 40px 40px/0 0 40px 40px;animation:cresce 8s ease-in-out infinite alternate}
+@keyframes cresce{from{height:36px}to{height:var(--m)}}
+.calda .b{position:absolute;top:calc(var(--m) + 28px);width:18px;height:22px;background:#4A2412;border-radius:50% 50% 50% 50%/60% 60% 40% 40%;opacity:0;animation:solta 9s ease-in infinite}
+@keyframes solta{0%,18%{transform:translateY(-14px) scale(.3);opacity:0}28%{transform:translateY(0) scale(1);opacity:1}45%{transform:translateY(10px) scale(1,1.15)}100%{transform:translateY(420px) scale(.9,1.6);opacity:1}}
+
+.hero-in{position:relative;z-index:2;padding:0 5vw}
+.eb{font-size:21px;font-weight:600;color:var(--ac);letter-spacing:-.015em;transition:opacity 1s .3s,transform 1s .3s}
+#hero h1{font-size:clamp(56px,11vw,160px);font-weight:700;letter-spacing:-.055em;line-height:.98;margin-top:10px;color:var(--tx);transition:opacity 1.1s .45s,transform 1.1s .45s cubic-bezier(.2,.8,.2,1)}
+#hero h1 span{color:var(--ch2)}
+@keyframes brilha{to{background-position:100% 0}}
+.lead{font-size:clamp(22px,2.8vw,34px);font-weight:600;letter-spacing:-.025em;line-height:1.2;color:var(--tx);margin-top:26px;transition:opacity 1s .8s,transform 1s .8s}
+.lead i{font-style:normal;color:var(--cz)}
+.bt{margin-top:34px;display:flex;gap:30px;justify-content:center;align-items:center;flex-wrap:wrap;transition:opacity 1s 1s,transform 1s 1s}
+.btn{display:inline-block;background:var(--ch);color:#fff;padding:15px 28px;border-radius:999px;font-size:17px;font-weight:500;transition:background .25s,transform .2s}
+.btn:hover{background:var(--ch2);transform:scale(1.04)}
+.lk{font-size:19px;color:var(--ac);font-weight:500}.lk:hover{text-decoration:underline}
+.cd{margin-top:64px;display:flex;justify-content:center;gap:clamp(18px,5vw,70px);transition:opacity 1s 1.2s,transform 1s 1.2s}
+.cd div{min-width:70px}
+.cd b{display:block;font-size:clamp(52px,7.5vw,104px);font-weight:700;letter-spacing:-.05em;line-height:1;font-variant-numeric:tabular-nums;color:var(--tx)}
+.cd b.v{animation:vira .5s}
+@keyframes vira{from{transform:translateY(-25%)}to{transform:none}}
+.cd small{display:block;margin-top:8px;font-size:14px;font-weight:500;color:var(--cz)}
+.cdl{margin-top:22px;font-size:19px;color:var(--cz);font-weight:500;transition:opacity 1s 1.3s}
+.cdl b{color:var(--tx);font-weight:600}
+.prod{position:relative;z-index:2;margin:80px auto 0;width:min(1060px,92vw);padding-bottom:0;transition:opacity 1.3s .9s,transform 1.3s .9s cubic-bezier(.2,.8,.2,1)}
+.tab{display:grid;grid-template-columns:repeat(5,1fr);gap:10px;padding:14px;background:linear-gradient(160deg,#4a2412,#24100a);border-radius:30px 30px 0 0;box-shadow:0 -10px 60px rgba(46,21,9,.25);
+ -webkit-mask:radial-gradient(circle at 100% 0,transparent 0 52px,#000 53px);mask:radial-gradient(circle at 100% 0,transparent 0 52px,#000 53px)}
+.tab .q{height:clamp(160px,20vw,250px);border-radius:18px;display:flex;flex-direction:column;justify-content:space-between;padding:22px 20px;color:#e8cfa8;
+ background:linear-gradient(145deg,#6b3820 0,#4a2412 50%,#3a1b0d 100%);box-shadow:inset 3px 3px 0 rgba(255,220,170,.16),inset -3px -3px 0 rgba(0,0,0,.35);transition:transform .35s,background .35s,color .35s}
+.tab .q i{font-style:normal;font-size:13px;font-weight:600;letter-spacing:.14em;opacity:.55}
+.tab .q span{font-size:clamp(20px,2.6vw,36px);font-weight:700;letter-spacing:-.035em;line-height:1.05}
+.tab .q:hover{transform:translateY(-12px);background:linear-gradient(145deg,#F2E4CF,#D9B48F);color:#2E1509}
+html.pre .eb,html.pre #hero h1,html.pre .lead,html.pre .bt,html.pre .cd,html.pre .cdl{transform:translateY(26px)}
+html.pre .prod{transform:translateY(80px)}
+html.h0 .eb,html.h0 #hero h1,html.h0 .lead,html.h0 .bt,html.h0 .cd,html.h0 .cdl,html.h0 .prod{opacity:1!important;transform:none!important;transition:none!important}
+
+/* seções */
+section.s2{padding:150px 0}
+.dk{background:var(--ch);color:var(--cr)}
+.dk .kk{color:var(--ac2)}.dk .sub{color:var(--cr2)}
+.lt{background:var(--bg);color:var(--tx)}
+.wh{background:var(--bg);color:var(--tx)}
+.kk{font-size:21px;font-weight:600;color:var(--ac);margin-bottom:14px}
+.big{font-size:clamp(46px,7.2vw,104px);font-weight:700;letter-spacing:-.052em;line-height:1}
+.big span{color:var(--ac)}.dk .big span{color:var(--ac2)}
+.dk .big{color:var(--cr)}
+.sub{font-size:clamp(20px,2.2vw,28px);font-weight:500;letter-spacing:-.02em;line-height:1.3;color:var(--cz);max-width:760px;margin-top:26px}
+.rv{transition:opacity .9s,transform .9s cubic-bezier(.2,.8,.2,1)}
+html.js .rv:not(.on){transform:translateY(46px)}
+html.rvall .rv{opacity:1!important;transform:none!important;transition:none!important}
+
+/* turma */
+.cols{display:grid;grid-template-columns:repeat(5,1fr);margin-top:90px;border-top:1px solid rgba(242,228,207,.2)}
+.col{padding:38px 26px 44px;border-left:1px solid rgba(242,228,207,.14);display:flex;flex-direction:column;transition:background .4s}
+.col:first-child{border-left:0;padding-left:0}
+.col:hover{background:rgba(242,228,207,.05)}
+.col .nm{font-size:clamp(34px,3.6vw,54px);font-weight:700;letter-spacing:-.045em;line-height:1}
+.col .tg{margin-top:14px;font-size:15px;font-weight:600;color:var(--ac2)}
+.col p{margin-top:18px;font-size:17px;line-height:1.5;color:var(--cr2)}
+.col .dq{margin-top:auto;padding-top:34px}
+.col .dq small{display:block;font-size:13px;font-weight:600;color:var(--cr2);margin-bottom:8px}
+.col .dq div{font-size:19px;font-weight:600;letter-spacing:-.02em;line-height:1.3;color:var(--cr);outline:none;border-bottom:1px solid rgba(242,228,207,.3);padding-bottom:6px}
+.col .dq div:focus{border-color:var(--ac2)}
+
+/* como */
+.pas{display:grid;grid-template-columns:repeat(3,1fr);gap:0;margin-top:90px}
+.pa{padding:0 40px 0 0}
+.pa+.pa{padding-left:40px;border-left:1px solid #d9d0c6}
+.pa .nu{font-size:clamp(120px,15vw,230px);font-weight:800;letter-spacing:-.07em;line-height:.85;color:var(--ch2)}
+.pa h3{font-size:clamp(28px,2.6vw,38px);font-weight:700;letter-spacing:-.035em;margin-top:30px}
+.pa p{margin-top:12px;font-size:19px;line-height:1.5;color:var(--cz);max-width:360px}
+
+/* sorteio */
+.seg{display:flex;flex-wrap:wrap;gap:6px;justify-content:center;margin-top:60px;padding:6px;background:rgba(242,228,207,.08);border-radius:999px;width:max-content;max-width:100%;margin-left:auto;margin-right:auto}
+.seg button{font:inherit;font-size:18px;font-weight:600;letter-spacing:-.02em;padding:13px 26px;border-radius:999px;border:0;background:transparent;color:var(--cr2);cursor:pointer;transition:all .3s}
+.seg button:hover{color:var(--cr)}
+.seg button.on{background:var(--cr);color:var(--ch)}
+.seg button.ja:after{content:"";display:inline-block;width:7px;height:7px;border-radius:50%;background:#30d158;margin-left:9px;vertical-align:middle}
+.voce{margin:26px auto 0;text-align:center;font-size:21px;font-weight:500;color:var(--cr2);min-height:58px;max-width:700px;line-height:1.4}
+.voce b{color:var(--cr);font-weight:600}
+.pg{display:grid;grid-template-columns:1fr minmax(300px,420px) 1fr;gap:5vw;align-items:center;margin-top:40px}
+.st{font-size:clamp(70px,9vw,140px);font-weight:700;letter-spacing:-.06em;line-height:.9;color:var(--cr)}
+.st small{display:block;margin-top:14px;font-size:19px;font-weight:500;letter-spacing:-.01em;color:var(--cr2)}
+.st.d{text-align:right}
+.palco{position:relative;aspect-ratio:420/540;border-radius:30px;overflow:hidden;box-shadow:0 40px 90px rgba(10,4,2,.45)}
+.cartao{position:absolute;inset:0;background:var(--bg);color:var(--tx);padding:38px 32px;display:flex;flex-direction:column}
+.cartao .kc{font-size:15px;font-weight:600;color:var(--cz)}
+.jan{height:96px;overflow:hidden;margin:16px 0 8px;-webkit-mask:linear-gradient(transparent,#000 22%,#000 78%,transparent);mask:linear-gradient(transparent,#000 22%,#000 78%,transparent)}
+.rolo div{height:96px;line-height:96px;font-size:62px;font-weight:700;letter-spacing:-.055em;white-space:nowrap}
+.cartao .ap{font-size:18px;font-weight:600;color:var(--ac);opacity:0}
+.cartao .pd{margin-top:auto;border-top:1px solid #d2d2d7;padding-top:20px;font-size:22px;font-weight:600;letter-spacing:-.025em;line-height:1.3;opacity:0}
+.cartao.fim .ap,.cartao.fim .pd{opacity:1}
+.folha{position:absolute;top:0;bottom:0;width:50%;background:linear-gradient(120deg,#6B3820,#A87B57 35%,#7A4A2E 60%,#9A6A45);transition:transform 1s cubic-bezier(.7,0,.2,1);cursor:pointer}
+.folha.e{left:0}.folha.d{right:0;background:linear-gradient(240deg,#6B3820,#A87B57 35%,#7A4A2E 60%,#9A6A45)}
+.rotulo{position:absolute;inset:0;z-index:3;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;pointer-events:none;transition:opacity .5s .2s}
+.rotulo .cx{background:var(--ch);color:var(--cr);padding:28px 24px;width:76%;border-radius:18px}
+.rotulo b{font-size:36px;font-weight:700;letter-spacing:-.045em;line-height:1;display:block}
+.rotulo span{display:block;margin-top:12px;font-size:14px;font-weight:500;color:var(--ac2)}
+.rotulo .dc{margin-top:24px;font-size:16px;font-weight:600;color:var(--cr)}
+.palco:not(.trav):not(.ab) .folha{animation:vibra 2s ease-in-out infinite}
+@keyframes vibra{50%{filter:brightness(1.12)}}
+.palco.trav .folha{filter:grayscale(.8) brightness(.5);cursor:not-allowed}
+.palco.ab .folha.e{transform:translateX(-102%)}.palco.ab .folha.d{transform:translateX(102%)}
+.palco.ab .rotulo{opacity:0}
+.palco.fast .folha,.palco.fast .rotulo{transition:none!important}
+.acs{margin-top:34px;display:flex;gap:30px;justify-content:center}
+.acs button{background:none;border:0;color:var(--ac2);font:inherit;font-size:17px;font-weight:500;cursor:pointer}
+.acs button:hover{text-decoration:underline}
+.nota{margin-top:60px;text-align:center;font-size:14px;color:var(--cr2)}
+
+
+.acesso{max-width:560px;margin:22px auto 0;text-align:center}
+#voce{font-size:21px;font-weight:500;color:var(--cr2);line-height:1.4;margin-bottom:18px}
+#voce b{color:var(--cr);font-weight:600}
+.pinrow{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
+.pinrow[hidden],.meu[hidden],.previa[hidden]{display:none}
+.pin{width:190px;font:inherit;font-size:28px;font-weight:700;letter-spacing:.45em;text-align:center;padding:11px 14px;border-radius:14px;border:1px solid rgba(242,228,207,.3);background:rgba(242,228,207,.06);color:var(--cr);outline:none}
+.pin:focus{border-color:var(--cr)}
+.bt2{font:inherit;font-size:17px;font-weight:600;padding:14px 26px;border-radius:999px;border:0;background:var(--cr);color:var(--ch);cursor:pointer;transition:transform .2s,background .2s}
+.bt2:hover{transform:scale(1.04);background:#fff8ee}
+.bt2:disabled{opacity:.5;cursor:wait}
+.lk2{background:none;border:0;font:inherit;font-size:16px;color:var(--cr2);cursor:pointer}.lk2:hover{color:var(--cr)}
+.erro{color:#F4B4A0;min-height:24px;margin-top:12px;font-size:16px}
+.meu{max-width:640px;margin:46px auto 0;border-top:1px solid rgba(242,228,207,.2);padding-top:30px}
+.meu label{display:block;font-size:17px;font-weight:600;color:var(--cr);margin-bottom:12px}
+.meu textarea{width:100%;min-height:96px;font:inherit;font-size:19px;font-weight:500;padding:16px;border-radius:16px;border:1px solid rgba(242,228,207,.3);background:rgba(242,228,207,.06);color:var(--cr);resize:vertical;outline:none}
+.meu textarea:focus{border-color:var(--cr)}
+.meu textarea::placeholder,.pin::placeholder{color:rgba(242,228,207,.35)}
+.lin2{display:flex;justify-content:space-between;align-items:center;margin-top:14px;gap:12px;flex-wrap:wrap}
+.ok2{color:#B9E0B0;font-size:15px}
+.previa{margin:40px auto 0;max-width:640px;text-align:center;font-size:14px;color:var(--cr2);border:1px dashed rgba(242,228,207,.3);border-radius:14px;padding:12px 16px}
+.col .dq div.vz{color:var(--cr2);font-weight:500;border-bottom-style:dashed}
+
+/* regras */
+.rg{margin-top:80px;border-top:1px solid #d9d0c6}
+.r{display:grid;grid-template-columns:1fr 2fr;gap:5vw;padding:46px 0;border-bottom:1px solid #d9d0c6;align-items:baseline}
+.r h3{font-size:clamp(34px,4vw,60px);font-weight:700;letter-spacing:-.05em;line-height:1}
+.r p{font-size:clamp(20px,2.2vw,30px);font-weight:500;letter-spacing:-.025em;line-height:1.3;color:var(--cz)}
+.r p b{color:var(--tx);font-weight:600}
+.fim-s{text-align:center;padding:170px 0 150px}
+.fim-s .big{font-size:clamp(70px,13vw,210px);letter-spacing:-.065em}
+.fim-s p{margin-top:24px;font-size:clamp(20px,2.4vw,30px);font-weight:500;color:var(--cr2);letter-spacing:-.02em}
+
+
+/* rodapé */
+footer#rodape{position:relative;background:var(--bg);color:var(--tx);padding:170px 0 34px;overflow:hidden;display:block;font-size:15px}
+.calda-sombra.pe{height:220px}
+.calda-sombra.pe .topo{background:var(--ch);top:-20px;height:60px}
+.calda-sombra.pe .d{top:30px;background:linear-gradient(#2E1509,#4A2412)}
+.calda-sombra.pe .b{top:calc(var(--m) + 18px)}
+.rp{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:5vw;padding-bottom:56px;border-bottom:1px solid #d9d0c6}
+.rp-lg{font-size:30px;font-weight:700;letter-spacing:-.04em;color:var(--ch)}
+.rp-m p{margin:12px 0 26px;color:var(--cz);font-size:17px;line-height:1.5;max-width:340px}
+.rp h4{font-size:13px;font-weight:600;color:var(--tx);margin-bottom:16px}
+.rp ul{list-style:none;display:grid;gap:11px}
+.rp li{color:var(--cz);font-size:15px}
+.rp li a{color:var(--cz);transition:color .2s}.rp li a:hover{color:var(--ch)}
+.rp-b{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;padding-top:22px;font-size:13px;color:var(--cz)}
+.rp-b a{color:var(--ac);font-weight:500}.rp-b a:hover{text-decoration:underline}
+@media (max-width:860px){.rp{grid-template-columns:1fr 1fr;gap:40px}.rp-m{grid-column:1/-1}}
+canvas#cf{position:fixed;inset:0;pointer-events:none;z-index:90}
+
+@media (max-width:1100px){.cols{grid-template-columns:repeat(2,1fr)}.col:nth-child(odd){padding-left:0;border-left:0}.col:nth-child(n+3){border-top:1px solid rgba(242,228,207,.14)}
+ .pg{grid-template-columns:1fr}.pg .palco{order:-1;width:min(420px,100%);margin:0 auto}.st,.st.d{text-align:center}.pg .st small{margin-top:8px}}
+@media (max-width:760px){nav ul{display:none}.calda .b{display:none}section.s2{padding:100px 0}.cols{grid-template-columns:1fr}.col{border-left:0;padding-left:0}.col:nth-child(n+2){border-top:1px solid rgba(242,228,207,.14)}
+ .pas{grid-template-columns:1fr;gap:50px}.pa+.pa{padding-left:0;border-left:0;border-top:1px solid #d9d0c6;padding-top:40px}
+ .r{grid-template-columns:1fr;gap:12px}.tab{grid-template-columns:repeat(2,1fr);border-radius:24px 24px 0 0}.tab .q{height:130px}.cd{gap:16px}.cd b{font-size:46px}.lk{font-size:17px}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html.js .rv:not(.on){opacity:1;transform:none}html.pre .eb,html.pre #hero h1,html.pre .lead,html.pre .bt,html.pre .cd,html.pre .cdl,html.pre .prod{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<div id="prog"></div><canvas id="cf"></canvas>
+<svg width="0" height="0" style="position:absolute"><defs><filter id="goo"><feGaussianBlur in="SourceGraphic" stdDeviation="9" result="b"/><feColorMatrix in="b" mode="matrix" values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  0 0 0 26 -11"/></filter></defs></svg>
+
+<nav id="nav"><div class="lg">Amigo Chocolate</div>
+ <ul><li><a href="#turma">A turma</a></li><li><a href="#como">Como funciona</a></li><li><a href="#sorteio">Sorteio</a></li><li><a href="#regras">Regras</a></li></ul></nav>
+
+<header id="hero">
+ <div class="calda-sombra"><div class="calda"><div class="topo"></div><i class="d" style="left:3%;width:34px;--m:130px;animation-duration:6s;animation-delay:0.0s"></i><i class="b" style="left:calc(3% + 8.0px);--m:130px;animation-duration:9s;animation-delay:0.0s"></i><i class="d" style="left:9%;width:22px;--m:150px;animation-duration:8s;animation-delay:-1.3s"></i><i class="b" style="left:calc(9% + 2.0px);--m:150px;animation-duration:11s;animation-delay:-0.9s"></i><i class="d" style="left:15%;width:28px;--m:110px;animation-duration:10s;animation-delay:-2.6s"></i><i class="b" style="left:calc(15% + 5.0px);--m:110px;animation-duration:13s;animation-delay:-1.8s"></i><i class="d" style="left:24%;width:20px;--m:80px;animation-duration:7s;animation-delay:-3.9000000000000004s"></i><i class="d" style="left:36%;width:26px;--m:70px;animation-duration:9s;animation-delay:-5.2s"></i><i class="d" style="left:48%;width:18px;--m:60px;animation-duration:6s;animation-delay:-6.5s"></i><i class="d" style="left:57%;width:24px;--m:76px;animation-duration:8s;animation-delay:-7.800000000000001s"></i><i class="d" style="left:68%;width:20px;--m:84px;animation-duration:10s;animation-delay:-9.1s"></i><i class="d" style="left:78%;width:30px;--m:130px;animation-duration:7s;animation-delay:-10.4s"></i><i class="b" style="left:calc(78% + 6.0px);--m:130px;animation-duration:10s;animation-delay:-7.2s"></i><i class="d" style="left:86%;width:24px;--m:230px;animation-duration:9s;animation-delay:-11.700000000000001s"></i><i class="b" style="left:calc(86% + 3.0px);--m:230px;animation-duration:12s;animation-delay:-8.1s"></i><i class="d" style="left:93%;width:36px;--m:230px;animation-duration:6s;animation-delay:-13.0s"></i><i class="b" style="left:calc(93% + 9.0px);--m:230px;animation-duration:9s;animation-delay:-9.0s"></i><i class="d" style="left:97%;width:18px;--m:120px;animation-duration:8s;animation-delay:-14.3s"></i><i class="b" style="left:calc(97% + 0.0px);--m:120px;animation-duration:11s;animation-delay:-9.9s"></i></div></div>
+ <div class="hero-in">
+  <div class="eb">Edição 2026</div>
+  <h1>Amigo<br><span>Chocolate.</span></h1>
+  <div class="lead">Cinco amigos. Um sorteio secreto.<br><i>Muito chocolate.</i></div>
+  <div class="bt"><a class="btn" href="#sorteio">Descobrir meu amigo</a><a class="lk" href="#turma">Conhecer a turma ›</a></div>
+  <div class="cd"><div><b id="cd">00</b><small>dias</small></div><div><b id="ch">00</b><small>horas</small></div><div><b id="cm">00</b><small>minutos</small></div><div><b id="cs">00</b><small>segundos</small></div></div>
+  <div class="cdl">até a troca, em <b>9 de dezembro</b> · presente de até <b>R$ 50</b></div>
+ </div>
+ <div class="prod"><div class="tab" id="tab"></div></div>
+</header>
+
+<section class="s2 dk" id="turma"><div class="w">
+ <div class="kk rv">A turma</div>
+ <h2 class="big rv">Cinco amigos.<br><span>Cinco paladares.</span></h2>
+ <p class="sub rv">Nomes fictícios, apelidos verdadeiros. Depois de sortear, cada um escreve aqui o chocolate que quer ganhar.</p>
+ <div class="cols rv" id="cols"></div>
+</div></section>
+
+<section class="s2 lt" id="como"><div class="w">
+ <div class="kk rv">Como funciona</div>
+ <h2 class="big rv">Três passos.<br><span>Zero spoiler.</span></h2>
+ <p class="sub rv">O sorteio é feito para ninguém tirar a si mesmo, e cada pessoa vê apenas o próprio resultado.</p>
+ <div class="pas">
+  <div class="pa rv"><div class="nu">1</div><h3>Escolha seu nome</h3><p>Crie um PIN de 4 números. Você nunca tira você mesmo e só sorteia uma vez.</p></div>
+  <div class="pa rv" style="transition-delay:.12s"><div class="nu">2</div><h3>Desembrulhe</h3><p>A embalagem de chocolate abre ao meio e a roleta gira entre os outros quatro até parar no seu amigo.</p></div>
+  <div class="pa rv" style="transition-delay:.24s"><div class="nu">3</div><h3>Boca fechada</h3><p>Guarde segredo até 9 de dezembro e use a dica do cartão para acertar no chocolate.</p></div>
+ </div>
+</div></section>
+
+<section class="s2 dk" id="sorteio"><div class="w">
+ <div style="text-align:center"><div class="kk rv">O sorteio</div>
+ <h2 class="big rv">Descubra quem<br><span>você tirou.</span></h2>
+ <p class="sub rv" style="margin-left:auto;margin-right:auto">Cada pessoa sorteia uma vez só, protegida por um PIN que ela mesma cria. Ninguém mais consegue ver quem você tirou.</p></div>
+ <div class="seg rv" id="seg"></div>
+ <div class="acesso" id="acesso"><p id="voce">Toque no seu nome para começar.</p>
+  <div class="pinrow" id="pinrow" hidden><input class="pin" id="pin" inputmode="numeric" maxlength="4" autocomplete="off" placeholder="····" aria-label="PIN de 4 números"><button class="bt2" id="ir">Entrar</button></div>
+  <div class="erro" id="erro"></div></div>
+ <div class="pg">
+  <div class="st rv"><span id="nab">0/5</span><small>já descobriram o amigo</small></div>
+  <div class="palco trav" id="palco">
+   <div class="cartao" id="cartao"><div class="kc">Você tirou</div><div class="jan"><div class="rolo" id="rolo"></div></div><div class="ap" id="ap"></div><div class="pd" id="pd"></div></div>
+   <div class="folha e" id="fe"></div><div class="folha d" id="fd"></div>
+   <div class="rotulo"><div class="cx"><b>Amigo<br>Chocolate</b><span id="rs">Escolha seu nome primeiro</span></div><div class="dc">Abre depois do PIN</div></div>
+  </div>
+  <div class="st d rv">09/12<small>dia da troca</small></div>
+ </div>
+ <div class="meu" id="meu" hidden><label for="meuped">O que você quer ganhar? Quem te tirou vai ver isso.</label>
+  <textarea id="meuped" maxlength="160" placeholder="Ex.: chocolate branco, trufa de maracujá, nada com coco..."></textarea>
+  <div class="lin2"><span class="ok2" id="ok2"></span><span style="display:flex;gap:22px;align-items:center"><button class="lk2" id="sair">Sair</button><button class="bt2" id="salvar">Salvar meu pedido</button></span></div></div>
+ <div class="previa" id="previa" hidden>Prévia: neste arquivo aberto no computador o sorteio é só de teste e some ao recarregar. Ele vale de verdade quando o site estiver no ar.</div>
+</div></section>
+
+<section class="s2 wh" id="regras"><div class="w">
+ <div class="kk rv">Combinado não sai caro</div>
+ <h2 class="big rv">O combinado.</h2>
+ <div class="rg">
+  <div class="r rv"><h3>Valor</h3><p><b>Até R$ 50 por presente.</b> O mesmo teto para todo mundo. Criatividade vale mais que preço.</p></div>
+  <div class="r rv"><h3>Só chocolate</h3><p><b>Barra, bombom, trufa, ovo, brownie, pão de mel.</b> Se derrete na boca, vale.</p></div>
+  <div class="r rv"><h3>Segredo total</h3><p><b>Ninguém conta quem tirou.</b> Quem contar paga o chocolate do próximo ano.</p></div>
+  <div class="r rv"><h3>A troca</h3><p><b>Dia 9 de dezembro.</b> Cada um descreve o amigo sem dizer o nome e a turma tenta adivinhar.</p></div>
+ </div>
+</div>
+<div class="fim-s dk" style="margin-top:130px;padding:160px 5vw"><div class="big rv"><span>9 de dezembro.</span></div><p class="rv">Segredo até lá.</p></div>
+</section>
+<footer id="rodape">
+ <div class="calda-sombra pe"><div class="calda"><div class="topo"></div><i class="d" style="left:5%;width:26px;--m:70px;animation-duration:6s;animation-delay:0.0s"></i><i class="d" style="left:14%;width:18px;--m:46px;animation-duration:8s;animation-delay:-1.1s"></i><i class="d" style="left:22%;width:30px;--m:96px;animation-duration:10s;animation-delay:-2.2s"></i><i class="d" style="left:33%;width:20px;--m:54px;animation-duration:7s;animation-delay:-3.3000000000000003s"></i><i class="d" style="left:45%;width:24px;--m:80px;animation-duration:9s;animation-delay:-4.4s"></i><i class="d" style="left:56%;width:16px;--m:40px;animation-duration:6s;animation-delay:-5.5s"></i><i class="d" style="left:64%;width:28px;--m:110px;animation-duration:8s;animation-delay:-6.6000000000000005s"></i><i class="d" style="left:75%;width:20px;--m:58px;animation-duration:10s;animation-delay:-7.700000000000001s"></i><i class="d" style="left:84%;width:26px;--m:88px;animation-duration:7s;animation-delay:-8.8s"></i><i class="d" style="left:93%;width:22px;--m:62px;animation-duration:9s;animation-delay:-9.9s"></i><i class="b" style="left:calc(22% + 6.0px);--m:96px;animation-duration:11s;animation-delay:-3.4s"></i><i class="b" style="left:calc(45% + 3.0px);--m:80px;animation-duration:13s;animation-delay:-6.8s"></i><i class="b" style="left:calc(64% + 5.0px);--m:110px;animation-duration:15s;animation-delay:-10.2s"></i><i class="b" style="left:calc(84% + 4.0px);--m:88px;animation-duration:17s;animation-delay:-13.6s"></i></div></div>
+ <div class="w">
+  <div class="rp">
+   <div class="rp-m"><div class="rp-lg">Amigo Chocolate</div><p>Cinco amigos, um sorteio secreto e muito chocolate. Edição 2026.</p><a class="btn" href="#sorteio">Descobrir meu amigo</a></div>
+   <div><h4>Navegue</h4><ul><li><a href="#hero">Início</a></li><li><a href="#turma">A turma</a></li><li><a href="#como">Como funciona</a></li><li><a href="#sorteio">Sorteio</a></li><li><a href="#regras">Regras</a></li></ul></div>
+   <div><h4>A troca</h4><ul><li>9 de dezembro</li><li>Presente de até R$ 50</li><li>Só chocolate</li><li>Segredo até lá</li></ul></div>
+   <div><h4>A turma</h4><ul><li>Elisa</li><li>Math</li><li>Ana Luiza</li><li>Camila</li><li>Rayssa</li></ul></div>
+  </div>
+  <div class="rp-b"><span>Amigo Chocolate 2026. Feito com cacau e fofoca.</span><a href="#hero">Voltar ao topo ↑</a></div>
+ </div>
+</footer>
+
+<script>
+const T=[
+ {id:'elisa',n:'Elisa',a:'a',tag:'Fã de K-pop',bio:'Sabe todas as coreografias e tem um bias para cada grupo. Se a embalagem for fofa, já ganhou metade.'},
+ {id:'math',n:'Math',a:'o',tag:'Hétero top!',bio:'Treino, whey e zero frescura. Jura que está de dieta, mas nunca recusa um pedaço.'},
+ {id:'ana',n:'Ana Luiza',a:'a',tag:'Esposa do Dan',bio:'Divide tudo com o Dan, menos o chocolate. Esse ela esconde na gaveta de cima.'},
+ {id:'camila',n:'Camila',a:'a',tag:'Traficante da boca (de bombom)',bio:'Sempre tem um bombom escondido na bolsa e uma fofoca nova para acompanhar.'},
+ {id:'rayssa',n:'Rayssa',a:'a',tag:'Sapata',bio:'Organizadora oficial deste amigo chocolate. Fez até site, então capricha no presente.'}];
+const $=id=>document.getElementById(id);const P=id=>T.find(p=>p.id===id);
+const esc=s=>String(s||'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+
+/* ---------- servidor (api.php) ou prévia local ---------- */
+let PREVIA=false;
+const FAKE={par:null,p:{}};
+function fakeApi(acao,d){
+ if(!FAKE.par){const ids=T.map(p=>p.id);let s;do{s=[...ids].sort(()=>Math.random()-.5)}while(s.some((x,i)=>x===ids[i]));FAKE.par={};ids.forEach((x,i)=>{FAKE.par[x]=s[i];FAKE.p[x]={pin:null,pedido:''}})}
+ const pub=()=>({pessoas:T.map(p=>({id:p.id,sorteou:!!FAKE.p[p.id].pin,pedido:FAKE.p[p.id].pedido}))});
+ if(acao==='estado')return pub();
+ const me=FAKE.p[d.id];if(!me)throw new Error('Nome inválido.');
+ if(!/^\d{4}$/.test(d.pin||''))throw new Error('O PIN precisa ter 4 números.');
+ let novo=false;if(!me.pin){me.pin=d.pin;novo=true}else if(me.pin!==d.pin)throw new Error('PIN errado.');
+ if(acao==='pedido'){me.pedido=String(d.texto||'').trim().slice(0,160)}
+ const al=FAKE.par[d.id];return Object.assign(pub(),{novo,alvo:al,pedidoAlvo:FAKE.p[al].pedido,meuPedido:me.pedido});
+}
+async function api(acao,d={}){
+ if(PREVIA)return fakeApi(acao,d);
+ const r=await fetch('/api/sorteio',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(Object.assign({acao},d)),cache:'no-store'});
+ let j={};try{j=await r.json()}catch(e){}
+ if(!r.ok)throw new Error(j.erro||'Não consegui falar com o servidor.');
+ return j;
+}
+
+/* ---------- barra, turma, relógio ---------- */
+$('tab').innerHTML=T.map((p,i)=>`<div class="q"><i>0${i+1}</i><span>${p.n}</span></div>`).join('');
+let EST={pessoas:T.map(p=>({id:p.id,sorteou:false,pedido:''}))};
+function turma(){$('cols').innerHTML=T.map(p=>{const e=EST.pessoas.find(x=>x.id===p.id)||{};const tem=(e.pedido||'').trim();
+ return `<div class="col"><div class="nm">${p.n}</div><div class="tg">${p.tag}</div><p>${p.bio}</p><div class="dq"><small>Quero ganhar</small><div class="${tem?'':'vz'}">${tem?esc(e.pedido):'Ainda não contou'}</div></div></div>`}).join('')}
+const AL=new Date('2026-12-09T00:00:00'),ant={};
+function tq(){const t=Math.max(0,AL-new Date())/1000,v=[t/86400,t%86400/3600,t%3600/60,t%60].map(Math.floor);
+ ['cd','ch','cm','cs'].forEach((id,k)=>{const s=String(v[k]).padStart(2,'0');if(ant[id]!==s){const e=$(id);e.textContent=s;e.classList.remove('v');void e.offsetWidth;e.classList.add('v');ant[id]=s}})}
+tq();setInterval(tq,1000);
+
+/* ---------- sorteio ---------- */
+let eu=null,pinOk=null;const palco=$('palco'),cart=$('cartao');
+function aplica(j){if(j&&j.pessoas){EST=j;turma();seg()}}
+function seg(){
+ $('nab').textContent=EST.pessoas.filter(x=>x.sorteou).length+'/'+T.length;
+ $('seg').innerHTML=T.map(p=>{const e=EST.pessoas.find(x=>x.id===p.id)||{};return `<button class="${eu===p.id?'on':''} ${e.sorteou?'ja':''}" data-id="${p.id}">${p.n}</button>`}).join('');
+ document.querySelectorAll('#seg button').forEach(b=>b.onclick=()=>escolhe(b.dataset.id));
+}
+function escolhe(id){
+ eu=id;pinOk=null;const p=P(id),e=EST.pessoas.find(x=>x.id===id)||{};
+ palco.classList.remove('ab','fast');palco.classList.add('trav');cart.classList.remove('fim');$('meu').hidden=true;$('erro').textContent='';
+ $('voce').innerHTML=e.sorteou?`<b>${p.n}</b>, você já sorteou. Digite o seu PIN para ver de novo.`:`Olá, <b>${p.n}</b>. Crie um PIN de 4 números. Ele guarda o seu resultado e só você vai saber.`;
+ $('ir').textContent=e.sorteou?'Ver meu amigo':'Criar PIN e sortear';
+ $('pinrow').hidden=false;$('pin').value='';setTimeout(()=>$('pin').focus(),50);
+ $('rs').textContent='Para '+p.n;seg();
+}
+async function entrar(){
+ const pin=$('pin').value.trim();
+ if(!/^\d{4}$/.test(pin)){$('erro').textContent='O PIN precisa ter 4 números.';return}
+ $('ir').disabled=true;$('erro').textContent='';
+ try{const j=await api('entrar',{id:eu,pin});pinOk=pin;aplica(j);abrir(j)}
+ catch(e){$('erro').textContent=e.message}
+ finally{$('ir').disabled=false}
+}
+$('ir').onclick=entrar;$('pin').addEventListener('keydown',e=>{if(e.key==='Enter')entrar()});
+$('pin').addEventListener('input',()=>{$('pin').value=$('pin').value.replace(/\D/g,'').slice(0,4)});
+function abrir(j){
+ const al=P(j.alvo),ou=T.filter(p=>p.id!==eu),L=[];for(let i=0;i<22;i++)L.push(ou[i%ou.length].n);L.push(al.n);
+ const r=$('rolo');r.innerHTML=L.map(n=>`<div>${n}</div>`).join('');r.style.transition='none';r.style.transform='none';
+ $('ap').textContent=al.tag;$('pd').textContent=(j.pedidoAlvo||'').trim()?'Quer ganhar: '+j.pedidoAlvo:(al.n+' ainda não contou o que quer ganhar. Volte depois.');
+ $('pinrow').hidden=true;$('voce').innerHTML=j.novo?'Sorteando...':'Abrindo o seu resultado...';
+ palco.classList.remove('trav');palco.classList.add('ab');
+ setTimeout(()=>palco.classList.add('fast'),1800);
+ setTimeout(()=>{r.style.transition='transform 3.2s cubic-bezier(.12,.6,.15,1)';r.style.transform=`translateY(${-(L.length-1)*96}px)`},1100);
+ setTimeout(()=>{r.style.transition='none';r.style.transform=`translateY(${-(L.length-1)*96}px)`;cart.classList.add('fim');if(j.novo)conf();
+  $('voce').innerHTML=`Você tirou ${al.a} <b>${al.n}</b>. Segredo até 9 de dezembro.`;
+  $('meuped').value=j.meuPedido||'';$('ok2').textContent='';$('meu').hidden=false},4500);
+}
+$('fe').onclick=$('fd').onclick=()=>{if(!pinOk)$('erro').textContent=eu?'Digite o PIN para abrir.':'Primeiro toque no seu nome.'};
+$('salvar').onclick=async()=>{$('salvar').disabled=true;$('ok2').textContent='';
+ try{const j=await api('pedido',{id:eu,pin:pinOk,texto:$('meuped').value});aplica(j);$('ok2').textContent='Pedido salvo.'}
+ catch(e){$('ok2').textContent=e.message}finally{$('salvar').disabled=false}};
+$('sair').onclick=()=>{eu=null;pinOk=null;palco.classList.remove('ab','fast');palco.classList.add('trav');cart.classList.remove('fim');$('meu').hidden=true;$('pinrow').hidden=true;$('erro').textContent='';$('voce').textContent='Toque no seu nome para começar.';$('rs').textContent='Escolha seu nome primeiro';seg()};
+
+turma();seg();
+(async()=>{const local=location.protocol==='file:'||/^(localhost|127\.0\.0\.1)$/.test(location.hostname);try{aplica(await api('estado'))}catch(e){if(local){PREVIA=true;$('previa').hidden=false;aplica(fakeApi('estado'))}else{$('voce').textContent='O sorteio está fora do ar agora. Tente de novo em alguns minutos.'}}})();
+setInterval(async()=>{if(PREVIA||document.hidden)return;try{const j=await api('estado');EST=j;seg();if(!$('meu').contains(document.activeElement))turma()}catch(e){}},20000);
+
+/* ---------- rolagem e confete ---------- */
+function rev(){document.querySelectorAll('.rv:not(.on)').forEach(e=>{const r=e.getBoundingClientRect();if(r.top<innerHeight*.92&&r.bottom>0)e.classList.add('on')})}
+addEventListener('scroll',rev);addEventListener('resize',rev);addEventListener('load',rev);setInterval(rev,500);rev();
+addEventListener('scroll',()=>{$('nav').classList.toggle('s',scrollY>120);$('prog').style.width=scrollY/(document.documentElement.scrollHeight-innerHeight)*100+'%'});
+function conf(){const c=$('cf'),x=c.getContext('2d');c.width=innerWidth;c.height=innerHeight;const co=['#F2E4CF','#D9B48F','#A87B57','#6B3820','#4A2412'];
+ const Q=Array.from({length:170},()=>({x:innerWidth/2,y:innerHeight/2,vx:(Math.random()-.5)*20,vy:-Math.random()*19-4,w:5+Math.random()*9,h:3+Math.random()*7,r:Math.random()*6,vr:(Math.random()-.5)*.3,c:co[Math.random()*co.length|0]}));let f=0;
+ (function l(){x.clearRect(0,0,c.width,c.height);Q.forEach(p=>{p.vy+=.45;p.x+=p.vx;p.y+=p.vy;p.vx*=.99;p.r+=p.vr;x.save();x.translate(p.x,p.y);x.rotate(p.r);x.fillStyle=p.c;x.fillRect(-p.w/2,-p.h/2,p.w,p.h);x.restore()});if(++f<190)requestAnimationFrame(l);else x.clearRect(0,0,c.width,c.height)})()}
+</script>
+</body>
+</html>
